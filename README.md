@@ -13,7 +13,7 @@ their functionality.
 
 [![Open in Cloud Shell](http://gstatic.com/cloudssh/images/open-btn.svg)](https://console.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https%3A%2F%2Fgithub.com%2FGoogleCloudPlatform%2FDataflowTemplates.git)
 
-## Status
+# Status
 
 [![Bigtable PR](https://github.com/GoogleCloudPlatform/DataflowTemplates/actions/workflows/bigtable-pr.yml/badge.svg?event=schedule&&?branch=main)](https://github.com/GoogleCloudPlatform/DataflowTemplates/actions?query=workflow%3A%22Bigtable+PR%22+branch%3Amain+event%3Aschedule)
 [![Datastream PR](https://github.com/GoogleCloudPlatform/DataflowTemplates/actions/workflows/datastream-pr.yml/badge.svg?event=schedule&&?branch=main)](https://github.com/GoogleCloudPlatform/DataflowTemplates/actions?query=workflow%3A%22Datastream+PR%22+branch%3Amain+event%3Aschedule)
